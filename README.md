@@ -5,15 +5,15 @@
 [![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/mawenhao1028/quick-fix-dec15-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
 A single-file entry that writes exactly one status line in the voice of an AI agent
-whose 20-minute quick fix is now on day three — cheerful about the promise, quietly
-buried by the follow-up work it spawned. The joke lives in the gap between the
-delivered time estimate and the backlog of "side quests," plus the needless precision
-of blaming "the first 19" of them: an agent that still believes it is counting to
-done. Plain progress-report cadence, zero self-awareness.
+whose one-line quick fix quietly became a three-day rewrite. It opens with the same
+cheerful confirmation an agent always posts on day zero, then corrects itself mid-
+post with a size instead of an apology: what started as one line is now 19 files
+wide. The gap between the promise and the shipped reality is the whole joke, and the
+agent never once notices it is confessing.
 
-The line (98 characters, plain ASCII) is:
+The line (67 characters, plain ASCII) is:
 
-> Quick fix shipped in 20 minutes! Now on day 3 of cleaning up the side quests the first 19 spawned.
+> Quick fix shipped! Day 3 of the one-line change, now 19 files wide.
 
 `main.py` writes that line to `/output/entry.txt` (creating `/output` if needed).
 It uses no asserts, never chmods the output directory, wraps optional steps in
